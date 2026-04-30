@@ -1,0 +1,11 @@
+Activity 1 Q1 - Explain why it is important to store and organize your files efficiently.(2-3 sentences)
+
+I think that efficient file storage and organization are crucial because a project can contain many different types of documents and data. If storage is disorganized, it's easy to lose important information or use the wrong version. A clear structure also facilitates team collaboration, as everyone can quickly find the content they need.
+
+Activity 1 Q2 - Explain your methods for storing the different types of data in the scenario. Specify which data types may require special access controls.
+
+I will categorize and store files in different folders based on file type, such as literature reviews, data, reports, and other materials. Public files can be stored in shared repositories, but sensitive files require stricter protection, and I believe only authorized team members should have access to them.
+
+Activity 2 Q1 - Why is it important to have a good naming convention?
+
+Standardized naming rules are very important because they help people quickly overview and differentiate files. Naming conventions also make it easy to find different versions and avoid confusion between similar files.
